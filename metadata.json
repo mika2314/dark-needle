@@ -1,0 +1,5 @@
+{
+  "name": "Dark Needle",
+  "description": "Sitio web oficial de Dark Needle: Streetwear, catálogo de productos y contacto directo vía WhatsApp.",
+  "requestFramePermissions": ["geolocation"]
+}
